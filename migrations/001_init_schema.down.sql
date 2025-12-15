@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS carts;
+DROP TABLE IF EXISTS pharmacies;
+DROP TABLE IF EXISTS product_embeddings;
+DROP TABLE IF EXISTS products;
+DROP EXTENSION IF EXISTS vector;
+
